@@ -1,5 +1,5 @@
 name: Nebenkosten (Nightly)
-version: "nightly.20261129-1244f7a"
+version: "nightly.20261208-08a6eff"
 slug: nebenkostenrechner-nightly
 stage: experimental
 description: Nightly-Stand von main - Monatliche Nebenkostenabrechnung für ein Zweifamilienhaus mit Wärmepumpe und PV-Anlage
