@@ -6,10 +6,14 @@ configuration:
       Optionally protect access with a password. The landlord sees and
       may do everything. Without a password the app is open and everyone
       is landlord.
-  mieter_password:
-    name: Tenant Password
+  mieter_wohnung1_password:
+    name: Tenant Password Apartment 1
     description: >-
-      Optional, one login for the tenant. What the tenant sees and does
-      is set by the landlord in the master data under Berechtigungen
+      Optional, login for the tenant of apartment 1. What tenants see and
+      do is set by the landlord in the master data under Berechtigungen
       (permissions). Only works together with the landlord password.
-      Leave empty (default) for no tenant login.
+      Leave empty (default) for no login for this apartment.
+  mieter_wohnung2_password:
+    name: Tenant Password Apartment 2
+    description: >-
+      Like the password for apartment 1, for the tenant of apartment 2.
