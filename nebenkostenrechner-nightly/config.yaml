@@ -17,10 +17,12 @@ environment:
   DB_PATH: /config/nebenkosten.db
 options:
   vermieter_password: ""
-  mieter_password: ""
+  mieter_wohnung1_password: ""
+  mieter_wohnung2_password: ""
 schema:
   vermieter_password: password?
-  mieter_password: password?
+  mieter_wohnung1_password: password?
+  mieter_wohnung2_password: password?
 ingress: true
 ingress_port: 8080
 panel_title: "Nebenkosten (Nightly)"

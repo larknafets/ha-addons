@@ -5,10 +5,14 @@ configuration:
     description: >-
       Optional per Kennwort absichern. Der Vermieter sieht und darf
       alles. Ohne Kennwort ist die App offen und jeder ist Vermieter.
-  mieter_password:
-    name: Mieter-Kennwort
+  mieter_wohnung1_password:
+    name: Mieter-Kennwort Wohnung 1
     description: >-
-      Optional, ein Login für den Mieter. Was der Mieter sieht und tut,
-      stellt der Vermieter in den Stammdaten unter Berechtigungen ein.
-      Wirkt nur zusammen mit dem Vermieter-Kennwort. Leer lassen
-      (Standard) für keinen Mieter-Login.
+      Optional, Login der Mieter:in von Wohnung 1. Was Mieter:innen sehen
+      und tun, stellt der Vermieter in den Stammdaten unter Berechtigungen
+      ein. Wirkt nur zusammen mit dem Vermieter-Kennwort. Leer lassen
+      (Standard) für keinen Login dieser Wohnung.
+  mieter_wohnung2_password:
+    name: Mieter-Kennwort Wohnung 2
+    description: >-
+      Wie das Kennwort für Wohnung 1, für die Mieter:in von Wohnung 2.

@@ -6,5 +6,6 @@ Bedienung und Login sind wie beim Add-on "Nebenkosten", siehe dessen [Dokumentat
 
 ## Unterschiede zum Release
 
+- **Mieter-Login je Wohnung:** Statt `mieter_password` gibt es `mieter_wohnung1_password` und `mieter_wohnung2_password`. Nach dem Update neu setzen, sonst können sich Mieter:innen nicht anmelden.
 - **Eigene Daten:** Die Datenbank liegt im eigenen Add-on-Ordner unter `/addon_configs/<repo>_nebenkostenrechner-nightly`. Der Release-Add-on bleibt unberührt, ein Wechsel nimmt aber auch keine Daten mit.
 - **Nie zurückkopieren:** Der Nightly kann die Datenbank auf ein neueres Schema bringen. Die Datenbank des Nightly nicht in den Release-Add-on kopieren.
